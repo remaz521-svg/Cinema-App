@@ -8,10 +8,12 @@ A modern cinema application UI built with Flutter and Dart, designed for a clean
 🎭 Categories: Browse movies by genre.
 👤 Account: Access user account options.
 🔐 Authentication: Login and Sign Up interfaces.
+
 🛠️ Tech Stack
 Flutter
 Dart
 Material Design
+
 📂 Project Structure
 text
 Cinema-App/
