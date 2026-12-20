@@ -30,6 +30,7 @@ Cinema-App/
 └── README.md
 
 📱 App Preview
+
 Home Screen	Explore Screen
 !Home	!Explore
 Account Screen	Login Screen
