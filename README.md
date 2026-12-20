@@ -2,48 +2,48 @@
 
 A modern cinema application UI built with Flutter and Dart, designed for a clean and intuitive movie browsing experience.
 
-✨ Features
-🏠 Home: Discover top-rated movies.
-🔍 Explore: Search and discover movies.
-🎭 Categories: Browse movies by genre.
-👤 Account: Access user account options.
-🔐 Authentication: Login and Sign Up interfaces.
+✨ Features  
+- 🏠 Home: Discover top-rated movies.
+- 🔍 Explore: Search and discover movies.
+- 🎭 Categories: Browse movies by genre.
+- 👤 Account: Access user account options.
+- 🔐 Authentication: Login and Sign Up interfaces.
 
-🛠️ Tech Stack
-Flutter
-Dart
-Material Design
+🛠️ Tech Stack  
+- Flutter
+- Dart
+- Material Design
 
 📂 Project Structure
-text
+ 
 Cinema-App/
-├── lib/
-│   ├── screens/
-│   └── main.dart
-├── screenshots/
-│   ├── home.png
-│   ├── explore.png
-│   ├── AccountScreen.png
-│   ├── login.png
-│   ├── Signup.png
-│   └── demo.webm
-├── pubspec.yaml
-└── README.md
+- ├── lib/
+- │   ├── screens/
+- │   └── main.dart
+- ├── screenshots/
+- │   ├── home.png
+- │   ├── explore.png
+- │   ├── AccountScreen.png
+- │   ├── login.png
+- │   ├── Signup.png
+- │   └── demo.webm
+- ├── pubspec.yaml
+- └── README.md
 
 📱 App Preview
 
 <p align="center">
-<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/home.png" width="45%" />
-<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/explore.png" width="45%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/home.png" width="30%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/explore.png" width="30%" />
 </p>
 
 <p align="center">
-<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/AccountScreen.png" width="45%" />
-<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/login.png" width="45%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/AccountScreen.png" width="30%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/login.png" width="30%" />
 </p>
 
 <p align="center">
-<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/Signup.png" width="45%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/Signup.png" width="30%" />
 </p>
 
 🎥 Application Demo
