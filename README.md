@@ -1,20 +1,19 @@
 🎬 Cinema App | Flutter UI/UX
 
-A modern cinema application UI built with Flutter and Dart, designed to provide a clean and intuitive experience for discovering and exploring movies.
+A modern cinema application UI built with Flutter and Dart, designed for a clean and intuitive movie browsing experience.
 
 ✨ Features
 🏠 Home: Discover top-rated movies.
 🔍 Explore: Search and discover movies.
-🎭 Movie Categories: Browse movies by genre.
+🎭 Categories: Browse movies by genre.
 👤 Account: Access user account options.
 🔐 Authentication: Login and Sign Up interfaces.
-
 🛠️ Tech Stack
-Flutter – UI framework.
-Dart – Programming language.
-Material Design – UI components and styling.
-
+Flutter
+Dart
+Material Design
 📂 Project Structure
+text
 Cinema-App/
 ├── lib/
 │   ├── screens/
@@ -31,40 +30,50 @@ Cinema-App/
 
 📱 App Preview
 
-Home Screen	Explore Screen
-!Home	!Explore
-Account Screen	Login Screen
-!Account	!Login
-Sign Up Screen
-!Sign Up
+<p align="center">
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/home.png" width="45%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/explore.png" width="45%" />
+</p>
+
+<p align="center">
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/AccountScreen.png" width="45%" />
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/login.png" width="45%" />
+</p>
+
+<p align="center">
+<img src="https://github.com/remaz521-svg/Cinema-App/raw/main/screenshots/Signup.png" width="45%" />
+</p>
 
 🎥 Application Demo
-▶️ Watch App Demo
+
+▶️ Watch Cinema App Demo
 
 🚀 Getting Started
 
-1. Clone the repository
+Clone the repository
 
 bash
 git clone https://github.com/remaz521-svg/Cinema-App.git
 
 
-2. Navigate to the project directory
+Navigate to the project directory
 
 bash
 cd Cinema-App
 
 
-3. Install dependencies
+Install dependencies
 
 bash
 flutter pub get
 
 
-4. Run the application
+Run the application
 
 bash
 flutter run
 
 
-Developed with Flutter & Dart.
+<p align="center">
+Developed with Flutter & Dart ❤️
+</p>
